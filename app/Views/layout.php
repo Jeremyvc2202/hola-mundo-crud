@@ -14,7 +14,7 @@
 <body>
   <header class="container">
     <h1>
-      <a href="<?= BASE_URL ? rtrim(BASE_URL,'/') : '' ?>/">👋 Hola Mundo — MVC + PHP + MySQL</a>
+      <a href="<?= BASE_URL ? rtrim(BASE_URL,'/') : '' ?>/">👋 Hola Mundo🌎 — MVC + PHP + MySQL</a>
     </h1>
     <nav>
       <a href="<?= BASE_URL ? rtrim(BASE_URL,'/') : '' ?>/mensajes">Mensajes</a>
